@@ -14,7 +14,7 @@ Gihub adresse: odiouf812
 
 •	Monitoring and evaluation
 
-Technical skills
+🔬 Technical skills
 •	Programing langages : R, Python, PowerBI, SQL
 
 •	Softwares : SPSS, STATA, NVIVO
