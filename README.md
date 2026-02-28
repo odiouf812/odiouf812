@@ -1,16 +1,26 @@
-## Hi there 👋
+Ousmane Diouf
 
-<!--
-**odiouf812/odiouf812** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Gihub adresse: odiouf812
 
-Here are some ideas to get you started:
+🔬 Area of expertise
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+•	Data management
+
+•	Data analysis quatitative and quantiative data
+
+•	Machine learning
+
+•	Biostatistics
+
+•	Monitoring and evaluation
+
+Technical skills
+•	Programing langages : R, Python, PowerBI, SQL
+
+•	Softwares : SPSS, STATA, NVIVO
+
+•	Survey data collection : KoboCollect, ODK
+
+In touch
+
+odiouf812@gmail.com
